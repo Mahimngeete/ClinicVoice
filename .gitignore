@@ -1,0 +1,44 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local database (created and seeded on first start)
+*.db
+*.db-*
+
+# Node
+node_modules/
+frontend/dist/
+.vite/
+coverage/
+
+# Logs and generated reports
+*.log
+logs/
+backend/scripts/scenario_report.json
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Personal notes, not part of the project
+INTERVIEW_PREP.md
+interview-coach/
+.claude/

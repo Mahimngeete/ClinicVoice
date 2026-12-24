@@ -1,0 +1,8 @@
+line-length = 130
+
+[lint]
+select = ["E", "F", "I", "B"]
+ignore = [
+    "B008",  # FastAPI's Depends()/Query() defaults are the documented style
+    "E501",  # long prompt and tool-description strings
+]
